@@ -208,14 +208,14 @@ window.PORTAFOLIO = {
   iniciativas: [
     {
       titulo: "Dominio de Datos",
-      subtitulo: "Plataforma web de entrenamiento en Excel, SQL Server y Power BI",
+      subtitulo: "Plataforma web de entrenamiento en Excel, SQL Server, Power BI y Python",
       anio: "2026",
       rol: "Diseño del producto, definición de contenidos y control de calidad. Desarrollo con asistencia de IA.",
       imagen: "img/iniciativas/dominio-datos.png",
       puntos: [
         "Analicé 195 ofertas laborales en el Perú para identificar las competencias más solicitadas y, a partir de ellas, definí el temario y la ruta de aprendizaje.",
-        "Definí la estructura de la plataforma: 36 temas y 840 ejercicios por niveles, con pruebas de dominio, simulacros técnicos y proyectos de KPI.",
-        "Dirigí el desarrollo con asistencia de IA: revisé cada entrega, levanté observaciones en varias rondas y validé que las respuestas coincidieran con SQL Server.",
+        "Definí la estructura de la plataforma: 51 temas y 1 201 ejercicios por niveles, con pruebas de dominio, simulacros técnicos y proyectos de KPI.",
+        "Dirigí el desarrollo con asistencia de IA: revisé cada entrega, levanté observaciones en varias rondas y validé que las respuestas coincidieran con Excel, SQL Server, Power BI y Python.",
       ],
       enlace: "https://ariel-caceres-datos.netlify.app",
     },
